@@ -1,0 +1,16 @@
+body{
+    padding: 20px;
+    text-align: center;
+    margin: auto;
+}
+nav{
+    padding:20px;
+
+}
+body{
+    font-family: Arial, sans-serif;
+    background-repeat: no-repeat; 
+    background-size: cover; 
+    background-position: center;
+    margin: 20px;
+}
